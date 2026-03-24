@@ -1,0 +1,36 @@
+# Bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Secrets and local credentials
+token.txt
+*.token
+*.secret
+
+# Python/Jupyter runtime artifacts
+.ipynb_checkpoints/
+
+# Training/evaluation artifacts
+artifacts/
+*.pth
+*.pt
+
+# Local models and large binaries
+*.pkl
+*.pickle
+
+# Dataset and derived caches (too large for regular git)
+data/input/batch_final.npy
+data/input/batch_final_user_items.pkl
